@@ -1,0 +1,47 @@
+client:
+  name: basic
+  file-system: device-agnostic
+tools: {}
+targets:
+  "MonitorControlDDC-arm64-apple-macosx-debug.module": ["<MonitorControlDDC-arm64-apple-macosx-debug.module>"]
+  "PackageStructure": ["<PackageStructure>"]
+  "main": ["<MonitorControlDDC-arm64-apple-macosx-debug.module>"]
+  "test": ["<MonitorControlDDC-arm64-apple-macosx-debug.module>"]
+default: "main"
+nodes:
+  "/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/Sources/MonitorControlDDC/":
+    is-directory-structure: true
+    content-exclusion-patterns: [".git",".build"]
+commands:
+  "/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/Sources/MonitorControlDDC/MonitorControlDDC.swift","/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/Sources/MonitorControlDDC/PrivateSymbols.swift","/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/Sources/MonitorControlDDC/_Vendored_Arm64DDC.swift","/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/Sources/MonitorControlDDC/_Vendored_IntelDDC.swift"]
+    outputs: ["/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/sources"]
+    description: "Write auxiliary file /Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/sources"
+
+  "/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt":
+    tool: write-auxiliary-file
+    inputs: ["<swift-get-version>","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"]
+    outputs: ["/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"]
+    always-out-of-date: "true"
+    description: "Write auxiliary file /Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+
+  "<MonitorControlDDC-arm64-apple-macosx-debug.module>":
+    tool: phony
+    inputs: ["/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/MonitorControlDDC.swift.o","/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/PrivateSymbols.swift.o","/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/_Vendored_Arm64DDC.swift.o","/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/_Vendored_IntelDDC.swift.o","/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/Modules/MonitorControlDDC.swiftmodule"]
+    outputs: ["<MonitorControlDDC-arm64-apple-macosx-debug.module>"]
+
+  "C.MonitorControlDDC-arm64-apple-macosx-debug.module":
+    tool: shell
+    inputs: ["/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/Sources/MonitorControlDDC/MonitorControlDDC.swift","/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/Sources/MonitorControlDDC/PrivateSymbols.swift","/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/Sources/MonitorControlDDC/_Vendored_Arm64DDC.swift","/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/Sources/MonitorControlDDC/_Vendored_IntelDDC.swift","/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt","/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/sources"]
+    outputs: ["/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/MonitorControlDDC.swift.o","/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/PrivateSymbols.swift.o","/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/_Vendored_Arm64DDC.swift.o","/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/_Vendored_IntelDDC.swift.o","/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/Modules/MonitorControlDDC.swiftmodule"]
+    description: "Compiling Swift Module 'MonitorControlDDC' (4 sources)"
+    args: ["/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc","-module-name","MonitorControlDDC","-emit-dependencies","-emit-module","-emit-module-path","/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/Modules/MonitorControlDDC.swiftmodule","-output-file-map","/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/output-file-map.json","-parse-as-library","-incremental","-c","@/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/sources","-I","/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/Modules","-target","arm64-apple-macosx15.0","-incremental","-enable-batch-mode","-serialize-diagnostics","-index-store-path","/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/index/store","-Onone","-enable-testing","-j18","-DSWIFT_PACKAGE","-DDEBUG","-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE","-module-cache-path","/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/ModuleCache","-parseable-output","-parse-as-library","-emit-objc-header","-emit-objc-header-path","/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/include/MonitorControlDDC-Swift.h","-swift-version","6","-suppress-warnings","-plugin-path","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing","-sdk","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-I","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-L","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-g","-Xcc","-isysroot","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk","-Xcc","-F","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-Xcc","-fPIC","-Xcc","-g","-package-name","monitorcontrolddc"]
+
+  "PackageStructure":
+    tool: package-structure-tool
+    inputs: ["/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/Sources/MonitorControlDDC/","/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/Package.swift","/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/Package.resolved"]
+    outputs: ["<PackageStructure>"]
+    description: "Planning build"
+    allow-missing-inputs: true
+

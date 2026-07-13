@@ -1,0 +1,3 @@
+module MonitorControlDDC {
+    header "/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/include/MonitorControlDDC-Swift.h"
+}

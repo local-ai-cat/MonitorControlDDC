@@ -1,0 +1,33 @@
+{
+  "": {
+    "swift-dependencies": "/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/primary.swiftdeps"
+  },
+  "/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/Sources/MonitorControlDDC/MonitorControlDDC.swift": {
+    "dependencies": "/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/MonitorControlDDC.d",
+    "object": "/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/MonitorControlDDC.swift.o",
+    "swiftmodule": "/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/MonitorControlDDC~partial.swiftmodule",
+    "swift-dependencies": "/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/MonitorControlDDC.swiftdeps",
+    "diagnostics": "/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/MonitorControlDDC.dia"
+  },
+  "/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/Sources/MonitorControlDDC/PrivateSymbols.swift": {
+    "dependencies": "/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/PrivateSymbols.d",
+    "object": "/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/PrivateSymbols.swift.o",
+    "swiftmodule": "/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/PrivateSymbols~partial.swiftmodule",
+    "swift-dependencies": "/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/PrivateSymbols.swiftdeps",
+    "diagnostics": "/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/PrivateSymbols.dia"
+  },
+  "/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/Sources/MonitorControlDDC/_Vendored_Arm64DDC.swift": {
+    "dependencies": "/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/_Vendored_Arm64DDC.d",
+    "object": "/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/_Vendored_Arm64DDC.swift.o",
+    "swiftmodule": "/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/_Vendored_Arm64DDC~partial.swiftmodule",
+    "swift-dependencies": "/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/_Vendored_Arm64DDC.swiftdeps",
+    "diagnostics": "/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/_Vendored_Arm64DDC.dia"
+  },
+  "/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/Sources/MonitorControlDDC/_Vendored_IntelDDC.swift": {
+    "dependencies": "/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/_Vendored_IntelDDC.d",
+    "object": "/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/_Vendored_IntelDDC.swift.o",
+    "swiftmodule": "/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/_Vendored_IntelDDC~partial.swiftmodule",
+    "swift-dependencies": "/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/_Vendored_IntelDDC.swiftdeps",
+    "diagnostics": "/Users/timapple/Documents/Github/Local-AI-Chat/Packages/MonitorControlDDC/.build/arm64-apple-macosx/debug/MonitorControlDDC.build/_Vendored_IntelDDC.dia"
+  }
+}
