@@ -14,6 +14,7 @@ import CoreGraphics
 /// upstream MonitorControl's IORegistry scoring (`Arm64DDC.getServiceMatches`).
 public final class MonitorArm64DDCService {
     private let service: IOAVService
+    private let reader: MonitorDDCVCPReader
     public let displayID: CGDirectDisplayID
     /// Upstream heuristics: `dummy` = a known fake/adapter EDID (e.g. some AOC
     /// dongles); `discouraged` = a service upstream would rather not drive.
@@ -22,14 +23,23 @@ public final class MonitorArm64DDCService {
 
     fileprivate init(service: IOAVService, displayID: CGDirectDisplayID, dummy: Bool, discouraged: Bool) {
         self.service = service
+        self.reader = MonitorDDCVCPReader(bus: MonitorIOAVServiceDDCBus(service: service))
         self.displayID = displayID
         self.dummy = dummy
         self.discouraged = discouraged
     }
 
+    /// The control's value, or nil when the monitor has no such control or gave no
+    /// well-formed reply. Our read, not upstream's (MonitorDDCVCPRead.swift says why).
+    /// Blocking for up to 450 ms: call it off the main thread.
     public func read(command: UInt8) -> (current: UInt16, maximum: UInt16)? {
-        guard let values = Arm64DDC.read(service: service, command: command) else { return nil }
-        return (values.current, values.max)
+        guard case let .value(current, maximum) = readVCP(command: command) else { return nil }
+        return (current, maximum)
+    }
+
+    /// The read with "unsupported" and "no reply" kept apart.
+    public func readVCP(command: UInt8) -> MonitorDDCReadResult {
+        reader.read(command: command)
     }
 
     @discardableResult

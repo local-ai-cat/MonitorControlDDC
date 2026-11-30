@@ -65,3 +65,14 @@ things upstream can change out from under us:
   that score 0. With CoreDisplay resolving, real displays score > 0, so this is fine.
   If a future monitor legitimately scores 0, reintroduce a fallback in the wrapper
   (`MonitorControlDDC.swift`), never by editing the vendored copies.
+- **Our Apple Silicon read (2026-11-30).** `MonitorArm64DDCService.read` no longer calls upstream's
+  `Arm64DDC.read`; it uses `MonitorDDCVCPRead.swift`. Upstream starts a one-byte read request's
+  checksum from 0x6E alone, where DDC/CI (and upstream's own writes) start from 0x6E ^ 0x51; an MSI
+  MPG321UX OLED ignored every such request and answered every standard one. Upstream also checks
+  only the reply's checksum, so a monitor repeating its previous reply (the MSI does, after a
+  rejected request) could hand back another control's value, and an "unsupported" reply read as 0.
+  Ours sends the standard checksum first and the old one only when that gets no well-formed reply
+  (3 + 2 attempts: upstream's 5, so a silent monitor still costs 450 ms), and accepts a reply only
+  when its source, length, opcode, result code, VCP code and checksum are all right; unsupported is
+  `.unsupported`. Writes and the Intel path are upstream's, unchanged. On an upstream bump, check
+  whether upstream fixed its read; if it did, this file can go.

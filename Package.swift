@@ -22,6 +22,11 @@ let package = Package(
             swiftSettings: [
                 .unsafeFlags(["-suppress-warnings"])
             ]
+        ),
+        .testTarget(
+            name: "MonitorControlDDCTests",
+            dependencies: ["MonitorControlDDC"],
+            path: "Tests/MonitorControlDDCTests"
         )
     ]
 )
